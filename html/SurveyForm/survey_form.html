@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Survey Form</title>
+    </head>
+<body>
+
+    <h1>Survey Form</h1>
+    
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>User Information</legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Experience Rating</legend>
+
+            <p>How satisfied are you with our service?</p>
+
+            <label>
+                <input type="radio" name="satisfaction" value="very_satisfied" required>
+                Very Satisfied
+            </label><br>
+
+            <label>
+                <input type="radio" name="satisfaction" value="satisfied">
+                Satisfied
+            </label><br>
+
+            <label>
+                <input type="radio" name="satisfaction" value="neutral">
+                Neutral
+            </label><br>
+
+            <label>
+                <input type="radio" name="satisfaction" value="unsatisfied">
+                Unsatisfied
+            </label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Features You Value Most</legend>
+
+            <label>
+                <input type="checkbox" name="features" value="design">
+                Design
+            </label><br>
+
+            <label>
+                <input type="checkbox" name="features" value="performance">
+                Performance
+            </label><br>
+
+            <label>
+                <input type="checkbox" name="features" value="usability">
+                Ease of Use
+            </label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>User Role</legend>
+
+            <label for="role">What best describes you?</label><br>
+            <select id="role" name="role" required>
+                <option value="">-- Select your role --</option>
+                <option value="student">Student</option>
+                <option value="professional">Professional</option>
+                <option value="hobbyist">Hobbyist</option>
+                <option value="other">Other</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Additional Feedback</legend>
+
+            <label for="comments">Additional comments or suggestions?</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>

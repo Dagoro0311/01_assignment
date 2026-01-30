@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+
+        <nav>
+            <a href="#about">About Me</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="profile.JPG" alt="Profile picture of Dona Claire Dagoro">
+
+            <p>
+                Hello! I am a noobie and aspiring web developer who enjoys learning new
+                technologies and building simple, functional websites. I am passionate
+                about improving my skills and gaining more experience in web development.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <p><strong>Full Name:</strong> Dona Claire L. Dagoro</p>
+                <p><strong>Email Address:</strong> clairelucila0311@gmail.com</p>
+                <p><strong>Contact Number:</strong> 09705291847</p>
+
+                <p>How did you hear about me?</p>
+
+                <label>
+                    <input type="radio" name="source" value="friend" required>
+                    Friend
+                </label><br>
+
+                <label>
+                    <input type="radio" name="source" value="social_media">
+                    Social Media
+                </label><br>
+
+                <label>
+                    <input type="radio" name="source" value="search_engine">
+                    Search Engine
+                </label><br>
+
+                <label>
+                    <input type="radio" name="source" value="other">
+                    Other
+                </label>
+
+                <br><br>
+
+                <p>Interests:</p>
+                <ul>
+                    <li>Volleyball</li>
+                    <li>Music</li>
+                    <li>Arts & Crafts</li>
+                </ul>
+
+                <p>What do you think about me?</p>
+
+                <label for="comments">Comments or Message:</label><br>
+                <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+
+                <br><br>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© Dona Claire Dagoro 2025</p>
+    </footer>
+
+</body>
+</html>

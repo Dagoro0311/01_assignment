@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;     
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: dodgerblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* Main container */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: white;
+    margin: 20px 0;         /* space between header & footer */
+    border-radius: 6px;
+}
+
+/* Left panel */
+.left-panel {
+    flex: 1;
+    background-color: #eee;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.left-panel .box {
+    height: 60px;
+    font-size: 1.2rem;
+}
+
+/* Right panel (2x2 layout) */
+.right-panel {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(2, 80px);
+    grid-template-rows: repeat(2, 80px);
+    gap: 10px;
+    align-content: start;
+}
+
+/* Box styling */
+.box {
+    background-color: lightcoral;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Footer */
+footer {
+    background-color: orangered;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
